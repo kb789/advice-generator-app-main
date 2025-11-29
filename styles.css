@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    min-height: 100vh;
+    padding: 1rem; /* prevents card touching screen edges */
+    
+    background: #f5f5f5;
+    font-family: sans-serif;
+    color: hsl(193, 38%, 86%);
+    background-color: #232732;
+    font-family: "Manrope", sans-serif;
+  }
+
+  .card {
+   
+    width: 100%;
+    max-width: 600px;
+    
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  
+    text-align: center;
+    background-color: #343A48;
+    position: relative;  
+   
+  }
+
+
+  p  {
+    color: hsl(150, 100%, 66%);
+    padding-bottom:3rem;
+    text-transform:uppercase;
+    font-size: .75rem;
+    letter-spacing: 0.25em; 
+    font-weight:700;
+    text-shadow: 0 1px 3px rgba(255, 255, 255, 0.2);
+
+
+  }
+
+
+
+  .card-icon {
+    width: 56px; /* Or any desired equal width */
+        height: 56px; /* Must be equal to width */
+        background-color: hsl(150, 100%, 66%); /* Or any desired color */
+        border-radius: 50%;
+    position: absolute;
+    bottom: -28px;             /* move icon downward so half hangs outside */
+    left: 50%;                 /* center horizontally */
+    transform: translateX(-50%);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    
+        
+      
+  }
+
+.hr {
+    position: absolute;
+  top: 75%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  
+}
+
+h2 {
+    padding-bottom: 5rem;
+    font-weight:600;
+    text-shadow: 0 1px 3px rgba(255, 255, 255, 0.2);
+}
+
+.hr {
+    display:none;
+    
+   
+}
+ .hr-mobile {
+   display:flex;
+   justify-content: center;
+   align-items: center;
+    overflow:hidden;
+    margin-bottom:3rem;
+ }
+
+
+@media screen and (min-width: 700px) {
+    .hr{
+        display:flex;
+   justify-content: center;
+   align-items: center;
+   margin-bottom:6rem;
+    }
+    .hr-mobile {
+        display:none;
+        
+       
+    }
+
+    
+  }
+
+  .card-icon:hover{ box-shadow: 0 0 15px hsl(150, 100%, 66%);}
